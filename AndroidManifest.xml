@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest
+    android:installLocation="preferExternal"
+    package="com.activision.boz"
+    platformBuildVersionCode="21"
+    platformBuildVersionName="5.0.1-1624448"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <application
+        android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
+        android:label="@string/app_name"
+        android:icon="@drawable/icon">
+        <activity
+            android:label="@string/app_name"
+            android:name=".Main"
+            android:launchMode="singleTask"
+            android:configChanges="keyboardHidden|locale|orientation|screenSize" />
+        <provider
+            android:name="com.ideaworks3d.marmalade.VFSProvider"
+            android:exported="false"
+            android:multiprocess="true"
+            android:authorities="zzzz3cbc70bb20f852f289fb0ebc606135c5.VFSProvider" />
+        <service
+            android:name="com.ideaworks3d.marmalade.s3eAndroidMarketBilling.s3eAndroidMarketBilling" />
+        <receiver
+            android:name="com.ideaworks3d.marmalade.s3eAndroidMarketBilling.s3eAndroidMarketBillingReceiver">
+            <intent-filter>
+                <action
+                    android:name="com.android.vending.billing.IN_APP_NOTIFY" />
+                <action
+                    android:name="com.android.vending.billing.RESPONSE_CODE" />
+                <action
+                    android:name="com.android.vending.billing.PURCHASE_STATE_CHANGED" />
+            </intent-filter>
+        </receiver>
+        <activity
+            android:theme="@style/Theme.Transparent"
+            android:name="com.ideaworks3d.marmalade.s3eAndroidGooglePlayBilling.PurchaseProxy" />
+        <activity
+            android:theme="@style/Theme.Empty"
+            android:name="com.sec.android.iap.lib.activity.InboxActivity"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:theme="@style/Theme.Empty"
+            android:name="com.sec.android.iap.lib.activity.PaymentActivity"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:theme="@style/Theme.Empty"
+            android:name="com.sec.android.iap.lib.activity.ItemActivity"
+            android:configChanges="orientation|screenSize" />
+        <activity
+            android:theme="@android:style/Theme.NoTitleBar"
+            android:label="IntroFlow"
+            android:name="com.openfeint.internal.ui.IntroFlow"
+            android:configChanges="keyboardHidden|orientation" />
+        <activity
+            android:theme="@android:style/Theme.NoTitleBar"
+            android:label="Dashboard"
+            android:name="com.openfeint.api.ui.Dashboard"
+            android:configChanges="keyboardHidden|orientation" />
+        <activity
+            android:theme="@android:style/Theme.NoTitleBar"
+            android:label="Settings"
+            android:name="com.openfeint.internal.ui.Settings"
+            android:configChanges="keyboardHidden|orientation" />
+        <activity
+            android:theme="@android:style/Theme.NoTitleBar"
+            android:label="NativeBrowser"
+            android:name="com.openfeint.internal.ui.NativeBrowser"
+            android:configChanges="keyboardHidden|orientation" />
+        <meta-data
+            android:name="xperiaplayoptimized_content"
+            android:resource="@string/xperia_content" />
+        <meta-data
+            android:name="game_display_name"
+            android:resource="@string/app_name" />
+        <meta-data
+            android:name="game_icon"
+            android:resource="@drawable/sony_icon" />
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version" />
+        <meta-data
+            android:name="com.google.android.gms.games.APP_ID"
+            android:value="@string/app_id" />
+        <activity
+            android:name="a.y.z.A"
+            android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" />
+        <meta-data
+            android:name="default-activity"
+            android:value="com.activision.boz.Main" />
+        <activity
+            android:label="@string/app_name"
+            android:name="a.y.z.HZ"
+            android:launchMode="singleTask"
+            android:configChanges="keyboardHidden|locale|orientation|screenSize">
+            <intent-filter>
+                <category
+                    android:name="android.intent.category.LAUNCHER" />
+                <action
+                    android:name="android.intent.action.MAIN" />
+            </intent-filter>
+        </activity>
+    </application>
+    <!-- Permite que la aplicación evite que el dispositivo entre en estado de inactividad. -->
+    <uses-permission
+        android:name="android.permission.WAKE_LOCK" />
+    <!-- Permite que la aplicación acceda a las funciones de teléfono del dispositivo. La aplicación puede utilizar este permiso para descubrir identificadores de dispositivos y números de teléfono, para saber si una llamada está activa y para conocer el número remoto con el que se ha establecido conexión mediante una llamada. -->
+    <uses-permission
+        android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission
+        android:name="android.permission.BATTERY_STATS" />
+    <!-- Permite que la aplicación modifique la configuración de audio global, por ejemplo, el volumen y la bocina de salida. -->
+    <uses-permission
+        android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <uses-permission
+        android:name="android.permission.SET_ORIENTATION" />
+    <!-- Permite que la aplicación cree sockets de red y utilice protocolos de red personalizados. El navegador y otras aplicaciones proporcionan los medios necesarios para el envío de datos a Internet, por lo que no hace falta utilizar este permiso para eso. -->
+    <uses-permission
+        android:name="android.permission.INTERNET" />
+    <!-- Permite que la aplicación vea información sobre las conexiones de red, por ejemplo, qué redes existen y están conectadas. -->
+    <uses-permission
+        android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Editar almacen. compartido -->
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <!-- Puede controlar si cuentas con la licencia necesaria para usar esta aplicación de Google Play. -->
+    <uses-permission
+        android:name="com.android.vending.CHECK_LICENSE" />
+    <!-- Permite al usuario comprar elementos a través de Google Play desde esta aplicación. -->
+    <uses-permission
+        android:name="com.android.vending.BILLING" />
+    <!-- Permite que la aplicación reciba paquetes enviados a todos los dispositivos de una red Wi-Fi que utilicen direcciones de multidifusión, no solo a tu dispositivo. Utiliza más batería que el modo que no es de multidifusión. -->
+    <uses-permission
+        android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
+    <!-- Permite que la aplicación vea información sobre la conexión a redes Wi-Fi, por ejemplo, si la conexión Wi-Fi está activada y cuál es el nombre de los dispositivos Wi-Fi conectados. -->
+    <uses-permission
+        android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission
+        android:name="android.permission.INTERACT_ACROSS_USERS_FULL" />
+    <!-- Permite que la aplicación obtenga una lista de las cuentas reconocidas por el dispositivo, entre las que se pueden incluir las cuentas creadas por las aplicaciones que hayas instalado. -->
+    <uses-permission
+        android:name="android.permission.GET_ACCOUNTS" />
+    <uses-feature
+        android:name="android.hardware.wifi"
+        android:glEsVersion="0x20000" />
+</manifest>

@@ -1,0 +1,34 @@
+{
+  "apkFileName": "Call_of_Duty_Black_Ops_Zombies_v1.0.8 (1)_src.apk",
+  "PackageInfo": {
+    "forcedPackageId": "127",
+    "renameManifestPackage": null
+  },
+  "doNotCompress": [
+    "resources.arsc",
+    "assets/blackops_loader.dz",
+    "assets/boz.s3e",
+    "mp3",
+    "png"
+  ],
+  "compressionType": false,
+  "sparseResources": false,
+  "version": "2.4.0-260519",
+  "sharedLibrary": false,
+  "VersionInfo": {
+    "versionName": "1.0.8.3",
+    "versionCode": "1045157"
+  },
+  "UsesFramework": {
+    "ids": [1],
+    "tag": null
+  },
+  "unknownFiles": {},
+  "apkFilePath": "/storage/emulated/0/Download/Call_of_Duty_Black_Ops_Zombies_v1.0.8 (1).apk",
+  "compactEntries": false,
+  "isFrameworkApk": false,
+  "sdkInfo": {
+    "minSdkVersion": "10",
+    "targetSdkVersion": "14"
+  }
+}
